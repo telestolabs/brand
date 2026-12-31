@@ -1,0 +1,49 @@
+# Telesto Labs brand
+
+Canonical home for Telesto Labs brand assets, usage rules and identity history. Each brand lives in its own top-level folder so products consume one brand without pulling in another.
+
+The repository is public so products and contributors can reference the same source and history. Telesto Labs maintains it and controls releases; product repos consume these files instead of copying assets into their own trees.
+
+## Structure
+
+Each brand folder is self-contained and follows the same shape:
+
+```text
+<brand>/
+  README.md      locked identity, usage rules and history
+  tokens.json    canonical design tokens, when the brand uses them
+  tokens.css     CSS mirror of the token values
+  fonts.css      webfont face rules
+  fonts/         webfont files and their licence texts
+  marks/         shipping logos, lockups and icons
+  icons/         supporting reusable shapes
+  design/        concept boards and exploration history, not shipped
+```
+
+Not every brand needs every folder, but runtime assets stay at stable paths inside its own folder. Design boards preserve provenance and must not be required by builds or applications.
+
+## Brands
+
+No product brands are published yet. Each brand gets its own guide and history when it is locked. The Telesto Labs house brand is planned for later.
+
+## Using a brand
+
+- Treat this repository as the source of truth. Do not fork or hand-copy marks, tokens or fonts into another repository.
+- Point consumer documentation and `AGENTS.md` files here for canonical usage rules.
+- Consume runtime files from the installed package or a documented local path; never link a build to a design board.
+- Telesto Labs maker credit is plain text in product docs, sites and app credits. Do not put it inside product marks, lockups or embedded product chrome.
+- Keep each brand's fonts and licence files together. Fonts can carry their own licences, independent of this repository's licence.
+
+## Licensing
+
+- Repository contents are licensed under AGPL-3.0-or-later unless a file states otherwise. See [`LICENSE`](LICENSE).
+- Third-party fonts keep their own licences, included next to the files in each brand's `fonts/` folder.
+- Telesto Labs names and marks identify Telesto Labs projects. Only Telesto Labs maintainers publish packages from this repository.
+
+## Versioning
+
+Brand releases use semantic versioning and immutable Git tags named `vX.Y.Z`. Consumers pin a tag and choose when to update. Changes limited to `design/`, documentation or history do not need a new release; runtime asset, token or usage-rule changes do.
+
+- Patch: fixes that do not change intended use.
+- Minor: backwards-compatible additions.
+- Major: changes that break consumers.

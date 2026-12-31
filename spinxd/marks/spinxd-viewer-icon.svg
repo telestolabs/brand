@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">SpinXD Viewer</title>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="#090B14" stroke="#F7F5FC" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="9" y="9" width="46" height="36" rx="8" fill="#121628" stroke="#F7F5FC" stroke-width="4"/>
+  <rect x="29.5" y="46" width="5" height="6.5" fill="#F7F5FC"/>
+  <rect x="20" y="52" width="24" height="5" rx="2.5" fill="#F7F5FC"/>
+  <g transform="translate(16 11) scale(.5)">
+    <path d="M12.681 26.824A20 20 0 0 1 48.383 20.528" fill="none" stroke="#2F9DFF" stroke-width="7.8" stroke-linecap="round"/>
+    <rect x="41.883" y="14.028" width="13" height="13" rx="3.5" fill="#2F9DFF"/>
+    <path d="M51.319 37.176A20 20 0 0 1 15.617 43.472" fill="none" stroke="#FF4D82" stroke-width="7.8" stroke-linecap="round"/>
+    <circle cx="15.617" cy="43.472" r="6.5" fill="#FF4D82"/>
+    <circle cx="32" cy="32" r="6.8" fill="#8DFF3A"/>
+  </g>
+</svg>

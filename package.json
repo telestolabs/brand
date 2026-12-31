@@ -1,6 +1,6 @@
 {
   "name": "@telestolabs/brand",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "private": true,
   "description": "Canonical brand assets, design tokens and usage rules for Telesto Labs projects",
   "license": "AGPL-3.0-or-later",

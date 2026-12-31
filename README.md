@@ -34,7 +34,7 @@ The repository is consumed as a GitHub dependency pinned to a release tag. It is
 ```json
 {
   "dependencies": {
-    "@telestolabs/brand": "github:telestolabs/brand#v1.0.0"
+    "@telestolabs/brand": "github:telestolabs/brand#v0.1.0"
   }
 }
 ```

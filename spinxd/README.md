@@ -122,7 +122,7 @@ the CSS mirror and carries the same values.
 - Product roles: `--sx-viewer*`, `--sx-generator*`, `--sx-pulse*`.
 - Shape, spacing, focus and icon geometry use `--sx-radius-*`, `--sx-space-*`,
   `--sx-focus-*` and `--sx-icon-*`.
-- Version: **1.0.0**. Treat changes as a brand version bump rather than an incidental
+- Version: **0.1.0**. Treat changes as a brand version bump rather than an incidental
   tweak.
 
 Minimal setup:

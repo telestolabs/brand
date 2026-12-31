@@ -1,0 +1,96 @@
+/* SpinXD Orbit design tokens v1.0.0 - locked 2026-12-30
+   Mirror of tokens.json. Do not edit values here without updating both files. */
+:root {
+  /* colour primitives */
+  --sx-color-ink-900: #090b14;
+  --sx-color-ink-800: #121628;
+  --sx-color-ink-700: #1a1f33;
+  --sx-color-cloud-0: #fcfbff;
+  --sx-color-cloud-50: #f3f2f7;
+  --sx-color-cloud-100: #f7f5fc;
+  --sx-color-slate-600: #5b6179;
+  --sx-color-slate-300: #a6abc4;
+  --sx-color-blue-500: #2f9dff;
+  --sx-color-blue-700: #0b63ce;
+  --sx-color-red-500: #ff4d82;
+  --sx-color-red-700: #c72c5a;
+  --sx-color-green-500: #8dff3a;
+  --sx-color-green-700: #2f7a16;
+
+  /* default light theme */
+  --sx-bg: var(--sx-color-cloud-50);
+  --sx-surface: var(--sx-color-cloud-0);
+  --sx-surface-raised: var(--sx-color-cloud-100);
+  --sx-text: var(--sx-color-ink-900);
+  --sx-text-muted: var(--sx-color-slate-600);
+  --sx-border: rgba(9, 11, 20, 0.14);
+  --sx-action: var(--sx-color-blue-500);
+  --sx-action-text: var(--sx-color-ink-900);
+  --sx-focus: var(--sx-color-blue-700);
+
+  /* product roles */
+  --sx-viewer: var(--sx-color-blue-500);
+  --sx-viewer-on: var(--sx-color-ink-900);
+  --sx-viewer-text-on-light: var(--sx-color-blue-700);
+  --sx-generator: var(--sx-color-red-500);
+  --sx-generator-on: var(--sx-color-ink-900);
+  --sx-generator-text-on-light: var(--sx-color-red-700);
+  --sx-pulse: var(--sx-color-green-500);
+  --sx-pulse-on: var(--sx-color-ink-900);
+  --sx-pulse-text-on-light: var(--sx-color-green-700);
+
+  /* typography */
+  --sx-font-display: "Archivo", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sx-font-body: "Archivo", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sx-font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --sx-weight-regular: 400;
+  --sx-weight-medium: 500;
+  --sx-weight-semibold: 600;
+  --sx-weight-heavy: 800;
+  --sx-display-stretch: 114%;
+  --sx-display-tracking: -0.06em;
+  --sx-role-tracking: 0.04em;
+
+  /* shape and spacing */
+  --sx-radius-xs: 6px;
+  --sx-radius-sm: 10px;
+  --sx-radius-md: 18px;
+  --sx-radius-lg: 24px;
+  --sx-radius-xl: 28px;
+  --sx-radius-2xl: 34px;
+  --sx-radius-pill: 999px;
+  --sx-space-1: 4px;
+  --sx-space-2: 8px;
+  --sx-space-3: 12px;
+  --sx-space-4: 16px;
+  --sx-space-5: 20px;
+  --sx-space-6: 24px;
+  --sx-space-8: 32px;
+  --sx-space-10: 40px;
+  --sx-space-12: 48px;
+  --sx-space-16: 64px;
+
+  /* focus and icon geometry */
+  --sx-focus-width: 2px;
+  --sx-focus-offset: 2px;
+  --sx-icon-grid: 64;
+  --sx-icon-tile-radius: 17;
+  --sx-icon-glyph-stroke: 7;
+  --sx-icon-min-size: 16px;
+  --sx-icon-app-size: 64px;
+  --sx-icon-clear-space: 8px;
+}
+
+/* dark theme overrides */
+[data-sx-theme="dark"],
+.sx-theme-dark {
+  --sx-bg: var(--sx-color-ink-900);
+  --sx-surface: var(--sx-color-ink-800);
+  --sx-surface-raised: var(--sx-color-ink-700);
+  --sx-text: var(--sx-color-cloud-100);
+  --sx-text-muted: var(--sx-color-slate-300);
+  --sx-border: rgba(247, 245, 252, 0.15);
+  --sx-action: var(--sx-color-blue-500);
+  --sx-action-text: var(--sx-color-ink-900);
+  --sx-focus: var(--sx-color-blue-500);
+}

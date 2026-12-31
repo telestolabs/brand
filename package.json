@@ -1,0 +1,34 @@
+{
+  "name": "@telestolabs/brand",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Canonical brand assets, design tokens and usage rules for Telesto Labs projects",
+  "license": "AGPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/telestolabs/brand.git"
+  },
+  "homepage": "https://github.com/telestolabs/brand#readme",
+  "bugs": {
+    "url": "https://github.com/telestolabs/brand/issues"
+  },
+  "files": [
+    "NOTICE.md",
+    "spinxd/README.md",
+    "spinxd/tokens.json",
+    "spinxd/tokens.css",
+    "spinxd/fonts.css",
+    "spinxd/fonts/",
+    "spinxd/marks/",
+    "spinxd/icons/"
+  ],
+  "exports": {
+    "./spinxd/tokens.json": "./spinxd/tokens.json",
+    "./spinxd/tokens.css": "./spinxd/tokens.css",
+    "./spinxd/fonts.css": "./spinxd/fonts.css",
+    "./spinxd/fonts/*": "./spinxd/fonts/*",
+    "./spinxd/marks/*": "./spinxd/marks/*",
+    "./spinxd/icons/*": "./spinxd/icons/*",
+    "./package.json": "./package.json"
+  }
+}

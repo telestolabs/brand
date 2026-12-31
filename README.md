@@ -27,6 +27,36 @@ Not every brand needs every folder, but runtime assets stay at stable paths insi
 
 The Telesto Labs house brand is planned for later.
 
+## Installing
+
+The repository is consumed as a GitHub dependency pinned to a release tag. It is not published to the npm registry.
+
+```json
+{
+  "dependencies": {
+    "@telestolabs/brand": "github:telestolabs/brand#v1.0.0"
+  }
+}
+```
+
+Run `npm install` and commit `package-lock.json`. Normal installs and CI keep using `npm ci`; the lockfile pins the resolved commit. The package version mirrors the Git tag, but the tag is what npm resolves.
+
+Use package paths for runtime files:
+
+```css
+@import "@telestolabs/brand/spinxd/fonts.css";
+@import "@telestolabs/brand/spinxd/tokens.css";
+```
+
+```ts
+import tokens from "@telestolabs/brand/spinxd/tokens.json";
+import viewerIcon from "@telestolabs/brand/spinxd/marks/spinxd-viewer-icon.svg";
+```
+
+Fonts, marks and icons are available under `@telestolabs/brand/spinxd/fonts/`, `.../marks/` and `.../icons/`. Reference boards such as `spinxd/orbit.html` are not included in installed packages.
+
+To update later, change the tag, run `npm install`, and commit the updated lockfile. Never move or reuse a published tag; ship changes as a new `vX.Y.Z` tag.
+
 ## Using a brand
 
 - Treat this repository as the source of truth. Do not fork or hand-copy marks, tokens or fonts into another repository.

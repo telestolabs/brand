@@ -38,7 +38,7 @@ No product brands are published yet. Each brand gets its own guide and history w
 
 - Repository contents are licensed under AGPL-3.0-or-later unless a file states otherwise. See [`LICENSE`](LICENSE).
 - Third-party fonts keep their own licences, included next to the files in each brand's `fonts/` folder.
-- Telesto Labs names and marks identify Telesto Labs projects. Only Telesto Labs maintainers publish packages from this repository.
+- Copyright, licence scope and trademark terms are set out in [`NOTICE.md`](NOTICE.md). Only Telesto Labs maintainers publish packages from this repository.
 
 ## Versioning
 

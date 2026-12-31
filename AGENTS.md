@@ -5,6 +5,7 @@ This repo is the canonical home for Telesto Labs brand assets, usage rules and i
 ## Read first
 
 - `README.md` - repository structure, ownership, licensing and versioning
+- `NOTICE.md` - copyright, licence scope and trademark terms
 - `<brand>/README.md` - locked assets, usage rules, tokens and history for that brand
 - `<brand>/design/` - concept boards and exploration history, never runtime inputs
 
